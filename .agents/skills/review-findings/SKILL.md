@@ -23,7 +23,8 @@ For every finding, gather direct evidence before judging it:
 
 - **Locate the referenced code.** Resolve the file path, function, or line the finding points to. If it points nowhere, that is a red flag: the finding may be stale or hallucinated. Search the codebase (grep/glob/read) for the described symbol or behavior when paths look wrong.
 - **Confirm the claim.** Reproduce the described defect or identify the described pattern in the current code. Capture concrete evidence: `file:line` and a quote of the relevant code.
-- **Check the context.** Read surrounding code, callers, tests, and any API contracts. A fix that looks right in isolation can break a caller, contradict expected behavior, or duplicate an existing utility.
+- **Check the context.** Read the whole file around the referenced code, not just the quoted hunk, then callers, tests, and any API contracts. Check conventions files (`AGENTS.md`, `CONVENTIONS.md`, `.editorconfig`) before treating a style difference as a defect. A fix that looks right in isolation can break a caller, contradict expected behavior, or duplicate an existing utility.
+- **Pin the trigger.** A confirmed defect needs a concrete input, state, or scenario that makes it fail. If you cannot name one, the finding is a hypothesis, not a fact.
 - **Check recency.** If the git history or current code shows the issue is already fixed or superseded, mark it so.
 
 ### 3. Judge each finding
@@ -39,7 +40,7 @@ Do not apply changes for findings that are FALSE POSITIVE or STALE.
 
 ### 4. Apply changes for confirmed findings
 
-- Make the smallest, most idiomatic edit that resolves the defect, consistent with the surrounding code.
+- Make the smallest, most idiomatic edit that resolves the defect, following the `code-guidelines` skill and staying consistent with the surrounding code.
 - Update or add tests when the finding surfaces a behavior that should be locked down, if the project tests that area.
 - Do not fix unrelated issues you spot unless they are directly in the fix's blast radius; note them separately instead.
 

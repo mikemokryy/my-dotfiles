@@ -284,12 +284,6 @@
                 },
                 "reasoningEffort": "none"
               }
-            },
-            {
-              "id": "gh-publisher",
-              "body": {
-                "temperature": 0.1
-              }
             }
           ]
         },
@@ -327,17 +321,7 @@
             }
           ]
         },
-        "glm-5.3-short": {
-          "settings": {
-            "textVerbosity": "low"
-          }
-        },
-        "glm-5.3-short-fast": {
-          "settings": {
-            "textVerbosity": "low"
-          }
-        },
-        "kimi-k3": {
+        "kimi-k3.1-pro": {
           "variants": [
             {
               "id": "academic-writer",

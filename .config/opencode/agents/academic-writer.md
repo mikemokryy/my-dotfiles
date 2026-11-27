@@ -1,7 +1,7 @@
 ---
 description: "Scientific writer for journal articles, theses, and research drafts; produces formal, non-plagiarized, fact-checked LaTeX matching the project's template and bibliography. Delegation contract: pass the target file/section, the author's request and intent, and constraints (terminology, citations, length) — do not pre-draft replacement prose or impose verbatim text; this agent writes the wording itself. Its prompt already enforces register, consistency, citation verification, and compilation; do not add post-edit rituals."
 mode: subagent
-model: "neuralwatt/kimi-k3#academic-writer"
+model: "neuralwatt/kimi-k3.1-pro#academic-writer"
 permissions:
   - action: edit
     resource: "*"

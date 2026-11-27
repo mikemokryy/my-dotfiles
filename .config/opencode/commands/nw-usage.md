@@ -1,5 +1,6 @@
 ---
 description: Show Neuralwatt energy usage
+model: neuralwatt/deepseek-v4.1-flash#none
 ---
 Here is my Neuralwatt API usage:
 

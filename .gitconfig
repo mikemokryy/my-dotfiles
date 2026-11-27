@@ -5,8 +5,8 @@
 	clean = git-lfs clean -- %f
 
 [user]
-	name = Mykhailo
-	email = 37027376+MikhailoMokryy@users.noreply.github.com
+	name = Mike
+	email = 37027376+mikemokryy@users.noreply.github.com
 
 [core]
 	excludesfile = ~/.gitignore_global

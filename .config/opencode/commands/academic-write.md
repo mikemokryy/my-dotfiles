@@ -1,5 +1,5 @@
 ---
-description: Draft or revise academic prose (thesis chapters, journal sections) in LaTeX with citation checks, running the academic-writer agent as a child session. Argument: what to write or change.
+description: "Draft or revise academic prose (thesis chapters, journal sections) in LaTeX with citation checks, running the academic-writer agent as a child session. Argument: what to write or change."
 agent: academic-writer
 subagent: true
 ---

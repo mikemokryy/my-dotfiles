@@ -1,6 +1,6 @@
 ---
 description: Summarize an Unreleased changelog section or latest release for non-technical readers.
-agent: change-auditor
+agent: general
 ---
 
 Follow the `changelog-summary` skill. Produce a consumer-facing summary from the applicable `CHANGELOG.md`.
