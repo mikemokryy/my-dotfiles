@@ -423,6 +423,11 @@
     },
     {
       "action": "shell",
+      "resource": "git remote get-url *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
       "resource": "git tag",
       "effect": "allow"
     },
@@ -652,18 +657,9 @@
               }
             },
             {
-              "id": "bug-triage",
+              "id": "deep",
               "settings": {
                 "reasoningEffort": "max"
-              },
-              "body": {
-                "temperature": 0.1
-              }
-            },
-            {
-              "id": "auditor",
-              "settings": {
-                "reasoningEffort": "high"
               },
               "body": {
                 "temperature": 0.1
