@@ -3,9 +3,9 @@ description: "Scientific writer for journal articles, theses, and research draft
 mode: subagent
 model: "neuralwatt/kimi-k3.1-pro#academic-writer"
 permissions:
-  - action: edit
+  - action: shell
     resource: "*"
-    effect: allow
+    effect: deny
   - action: shell
     resource: "tectonic *"
     effect: allow
@@ -30,12 +30,9 @@ permissions:
   - action: shell
     resource: "latexindent *"
     effect: allow
-  - action: shell
-    resource: "python*"
-    effect: deny
-  - action: shell
-    resource: "node*"
-    effect: deny
+  - action: edit
+    resource: "*"
+    effect: allow
   - action: subagent
     resource: "*"
     effect: deny

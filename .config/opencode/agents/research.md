@@ -16,13 +16,13 @@ permissions:
     resource: "git status *"
     effect: allow
   - action: shell
+    resource: "git diff *"
+    effect: allow
+  - action: shell
     resource: "git log *"
     effect: allow
   - action: shell
     resource: "git show *"
-    effect: allow
-  - action: shell
-    resource: "git diff *"
     effect: allow
   - action: shell
     resource: "git blame *"
@@ -31,22 +31,28 @@ permissions:
     resource: "git grep *"
     effect: allow
   - action: shell
-    resource: "git rev-parse *"
+    resource: "git ls-tree *"
     effect: allow
   - action: shell
     resource: "git ls-files *"
     effect: allow
   - action: shell
-    resource: "git ls-tree *"
+    resource: "git rev-parse *"
     effect: allow
   - action: shell
     resource: "rg *"
     effect: allow
   - action: shell
-    resource: "grep *"
+    resource: "jq *"
     effect: allow
   - action: shell
-    resource: "cat *"
+    resource: "file *"
+    effect: allow
+  - action: shell
+    resource: "stat *"
+    effect: allow
+  - action: shell
+    resource: "echo *"
     effect: allow
   - action: shell
     resource: "head *"
@@ -55,22 +61,10 @@ permissions:
     resource: "tail *"
     effect: allow
   - action: shell
-    resource: "ls *"
-    effect: allow
-  - action: shell
     resource: "wc *"
     effect: allow
   - action: shell
-    resource: "jq *"
-    effect: allow
-  - action: shell
     resource: "curl *"
-    effect: allow
-  - action: shell
-    resource: "python*"
-    effect: allow
-  - action: shell
-    resource: "node*"
     effect: allow
 ---
 

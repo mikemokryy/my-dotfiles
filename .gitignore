@@ -117,6 +117,7 @@
 # OpenCode
 !.config/opencode/
 .config/opencode/*
+!.config/opencode/AGENTS.md
 !.config/opencode/opencode.jsonc
 !.config/opencode/cli.json
 !.config/opencode/themes/

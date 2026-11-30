@@ -118,113 +118,463 @@
     },
     {
       "action": "shell",
-      "resource": "python*",
+      "resource": "git *",
       "effect": "ask"
     },
     {
       "action": "shell",
-      "resource": "node*",
+      "resource": "*/git *",
       "effect": "ask"
     },
     {
       "action": "shell",
-      "resource": "npx*",
+      "resource": "command git *",
       "effect": "ask"
     },
     {
       "action": "shell",
-      "resource": "git commit *",
+      "resource": "env *git *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*gh *",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "*rm -rf *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "git push *",
+      "resource": "*rm -fr *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "git rebase *",
+      "resource": "*sudo *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "git reset *",
+      "resource": "*su *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "git clean *",
+      "resource": "*ssh *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "git merge *",
+      "resource": "*scp *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "git tag *",
+      "resource": "*/dd *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "gh *",
+      "resource": "command dd *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "ssh *",
+      "resource": "env *dd *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "scp *",
+      "resource": "*dd if=*",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "sudo *",
+      "resource": "*dd of=*",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "su *",
+      "resource": "*mkfs *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "eval *",
+      "resource": "*shutdown *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "exec *",
+      "resource": "*reboot *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "source *",
+      "resource": "*eval *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "dd *",
+      "resource": "*git*commit *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "mkfs *",
+      "resource": "*git*push *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "shutdown *",
+      "resource": "*git*reset --hard *",
       "effect": "deny"
     },
     {
       "action": "shell",
-      "resource": "reboot *",
+      "resource": "*git*checkout -- *",
       "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*restore *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*clean *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*stash *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*merge *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*cherry-pick *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*revert *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*am *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*pull *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*rebase *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*commit-tree *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*update-ref *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*tag *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*branch *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*reflog *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*ci *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*git*co *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "*xargs*git *",
+      "effect": "deny"
+    },
+    {
+      "action": "shell",
+      "resource": "git status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git log *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git blame *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git shortlog *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git describe *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git rev-parse *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git ls-files *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git ls-remote *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git cat-file *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git reflog",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git reflog show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git reflog --*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch --list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch --show-current*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git remote",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git remote -v",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git remote show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git tag",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git tag -l*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git tag --list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git stash list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git stash show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git worktree list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git grep *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git config --get*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git config -l*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git config --list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh issue view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh issue list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr checks *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh pr status",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh repo list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh run list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh release view *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh release list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh label list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "gh auth status",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git fetch",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git fetch --all*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git fetch --dry-run*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch -a",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch -v",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git branch -r",
+      "effect": "allow"
     }
   ],
   "providers": {
@@ -356,74 +706,26 @@
           "action": "edit",
           "resource": "*",
           "effect": "allow"
-        },
-        {
-          "action": "shell",
-          "resource": "python*",
-          "effect": "allow"
         }
       ]
     },
     "plan": {
-      "model": "{env:OPENCODE_BIG_MODEL}#high",
-      "permissions": [
-        {
-          "action": "shell",
-          "resource": "python*",
-          "effect": "allow"
-        }
-      ]
+      "model": "{env:OPENCODE_BIG_MODEL}#high"
     },
     "general": {
       "model": "{env:OPENCODE_MODEL}#high"
     },
     "explore": {
-      "model": "{env:OPENCODE_MODEL}#low",
-      "permissions": [
-        {
-          "action": "shell",
-          "resource": "python*",
-          "effect": "allow"
-        },
-        {
-          "action": "shell",
-          "resource": "node*",
-          "effect": "allow"
-        }
-      ]
+      "model": "{env:OPENCODE_MODEL}#low"
     },
     "compaction": {
       "model": "{env:OPENCODE_MODEL}#high"
     },
     "title": {
-      "model": "{env:OPENCODE_MODEL}#none",
-      "permissions": [
-        {
-          "action": "webfetch",
-          "resource": "*",
-          "effect": "deny"
-        },
-        {
-          "action": "websearch",
-          "resource": "*",
-          "effect": "deny"
-        }
-      ]
+      "model": "{env:OPENCODE_MODEL}#none"
     },
     "summary": {
-      "model": "{env:OPENCODE_MODEL}#low",
-      "permissions": [
-        {
-          "action": "webfetch",
-          "resource": "*",
-          "effect": "deny"
-        },
-        {
-          "action": "websearch",
-          "resource": "*",
-          "effect": "deny"
-        }
-      ]
+      "model": "{env:OPENCODE_MODEL}#low"
     }
   }
 }

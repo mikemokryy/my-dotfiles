@@ -43,36 +43,6 @@ permissions:
     resource: "rg *"
     effect: allow
   - action: shell
-    resource: "grep *"
-    effect: allow
-  - action: shell
-    resource: "cat *"
-    effect: allow
-  - action: shell
-    resource: "head *"
-    effect: allow
-  - action: shell
-    resource: "tail *"
-    effect: allow
-  - action: shell
-    resource: "ls *"
-    effect: allow
-  - action: shell
-    resource: "wc *"
-    effect: allow
-  - action: shell
-    resource: "sort *"
-    effect: allow
-  - action: shell
-    resource: "uniq *"
-    effect: allow
-  - action: shell
-    resource: "cut *"
-    effect: allow
-  - action: shell
-    resource: "tr *"
-    effect: allow
-  - action: shell
     resource: "jq *"
     effect: allow
   - action: shell
@@ -82,10 +52,16 @@ permissions:
     resource: "stat *"
     effect: allow
   - action: shell
-    resource: "pwd"
+    resource: "echo *"
     effect: allow
   - action: shell
-    resource: "echo *"
+    resource: "head *"
+    effect: allow
+  - action: shell
+    resource: "tail *"
+    effect: allow
+  - action: shell
+    resource: "wc *"
     effect: allow
 ---
 

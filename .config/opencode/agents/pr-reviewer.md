@@ -4,12 +4,6 @@ mode: subagent
 model: "neuralwatt/glm-5.3#auditor"
 permissions:
   - action: shell
-    resource: "gh pr view*"
-    effect: allow
-  - action: shell
-    resource: "gh pr diff*"
-    effect: allow
-  - action: shell
     resource: "gh api repos/*/pulls/*/comments*"
     effect: allow
   - action: shell
@@ -20,12 +14,6 @@ permissions:
     effect: allow
   - action: edit
     resource: "*"
-    effect: allow
-  - action: shell
-    resource: "python*"
-    effect: allow
-  - action: shell
-    resource: "node*"
     effect: allow
   - action: subagent
     resource: "*"

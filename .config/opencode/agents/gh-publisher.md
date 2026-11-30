@@ -4,6 +4,9 @@ mode: subagent
 model: neuralwatt/deepseek-v4.1-flash#none
 permissions:
   - action: shell
+    resource: "*"
+    effect: deny
+  - action: shell
     resource: "gh issue create *"
     effect: allow
   - action: shell
