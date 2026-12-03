@@ -143,6 +143,116 @@
     },
     {
       "action": "shell",
+      "resource": "git -C * status *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * log *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * diff *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * blame *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * shortlog *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * describe *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * rev-parse *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * ls-files *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * ls-remote *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * ls-tree *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * cat-file *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * grep *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * remote",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * remote -v",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * remote show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * remote get-url *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * worktree list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * config --get*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * config -l*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * config --list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * fetch*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
       "resource": "*rm -rf *",
       "effect": "deny"
     },
@@ -579,6 +689,61 @@
     {
       "action": "shell",
       "resource": "git branch -r",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * reflog show *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * reflog --*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * branch --list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * branch --show-current*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * branch -a",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * branch -v",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * branch -r",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * tag -l*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * tag --list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * stash list*",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "git -C * stash show *",
       "effect": "allow"
     }
   ],
