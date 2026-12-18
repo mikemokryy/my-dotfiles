@@ -1,17 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/frontend-design/SKILL.md",
-      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
-      "pluginName": "example-skills",
-      "installedAt": "2026-11-02T14:00:56.924Z",
-      "updatedAt": "2026-11-02T14:00:56.924Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -24,12 +11,27 @@
     "fx",
     "gemini-cli",
     "github-copilot",
+    "goose",
     "kilo",
     "kimi-code-cli",
     "opencode",
     "pi",
     "warp",
     "zed",
+    "zencoder",
     "claude-code"
-  ]
+  ],
+  "skills": {
+    "frontend-design": {
+      "installedAt": "2026-11-02T14:00:56.924Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-11-02T14:00:56.924Z"
+    }
+  },
+  "version": 3
 }

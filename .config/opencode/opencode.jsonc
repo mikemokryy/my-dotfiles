@@ -848,6 +848,15 @@
               "settings": {
                 "reasoningEffort": "high"
               }
+            },
+            {
+              "id": "deep",
+              "settings": {
+                "reasoningEffort": "max"
+              },
+              "body": {
+                "temperature": 0.1
+              }
             }
           ]
         }

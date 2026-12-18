@@ -1,7 +1,8 @@
 ---
 description: Bug diagnosis before implementation. Use for failing tests, stack traces, regressions, or incorrect behavior when the root cause is unknown.
 mode: subagent
-model: "neuralwatt/glm-5.3#deep"
+# model: "neuralwatt/glm-5.3#deep"
+model: "neuralwatt/kimi-k3.1-pro#deep"
 permissions:
   - action: edit
     resource: "*"

@@ -1,7 +1,8 @@
 ---
 description: "Applies code-review findings end to end: verifies every finding against the code via the review-findings workflow, classifies it, edits, runs the project's tests, and returns a complete standalone report. Primary input is pasted findings (e.g. /review output); alternatively a PR number or URL to fetch its review comments. Do not re-apply or continue its work in the parent — its report is final."
 mode: subagent
-model: "neuralwatt/glm-5.3#deep"
+#model: "neuralwatt/glm-5.3#deep"
+model: "neuralwatt/kimi-k3.1-pro#deep"
 permissions:
   - action: shell
     resource: "gh api repos/*/pulls/*/comments*"

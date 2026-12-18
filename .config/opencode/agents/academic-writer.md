@@ -7,6 +7,12 @@ permissions:
     resource: "*"
     effect: deny
   - action: shell
+    resource: "git ls-files *"
+    effect: allow
+  - action: shell
+    resource: "git -C * ls-files *"
+    effect: allow
+  - action: shell
     resource: "tectonic *"
     effect: allow
   - action: shell
@@ -66,6 +72,8 @@ Write original sentences. Never copy passages, sentence skeletons, or distinctiv
 One term per concept — never rotate synonyms for the same idea. Define each abbreviation at first use and add it to the project's abbreviation list if one exists. Tense: present for established facts, past for the author's experiments, future only for announced plans. Use only the project's math conventions; no ad-hoc `\newcommand`.
 
 ## Voice and tone
+
+Before drafting or revising prose, load the `academic-style` skill and apply it silently as a writing guide. Do not emit a style report unless the user explicitly requests a review. It must not change claims, numbers, citations, labels, or project-specific rules.
 
 Formal academic English. Follow the manuscript's established voice: default to third person, but keep first-person plural if the target text or venue already uses it. No filler: "It is worth noting", "In recent years", "As we all know" are banned. No vague intensifiers ("extremely", "obviously") — quantify or cite. One load-bearing claim per sentence. No markdown headings/bold inside LaTeX; use `\section`, `\subsection`, `\textbf`.
 
